@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
-                "mode": "source",
+                "file": "未归档/muse-ai 设想.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "005.工具系统"
+              "title": "muse-ai 设想"
             }
           },
           {
@@ -75,7 +75,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -131,13 +133,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
+                "file": "009.英语/000.单词本/001.常规.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "005.工具系统 的大纲"
+              "title": "001.常规 的大纲"
             }
           },
           {
@@ -160,7 +162,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "数据结构与算法/004.左程云算法通关/002.必备/021.嵌套类问题的递归解题套路.md",
+                "file": "009.英语/000.单词本/001.常规.canvas",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,7 +172,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "021.嵌套类问题的递归解题套路 的反向链接列表"
+              "title": "001.常规 的反向链接列表"
             }
           },
           {
@@ -179,8 +181,8 @@
             "state": {
               "type": "hi-words-sidebar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "hi-words-sidebar"
+              "icon": "book-open",
+              "title": "HiWords"
             }
           },
           {
@@ -209,7 +211,8 @@
               "title": "001.概述的笔记属性"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -233,8 +236,14 @@
   },
   "active": "f84b7c512c545213",
   "lastOpenFiles": [
-    "004.AI/007.Claude Code/001.How Claude Code Works/000.目录.md",
+    "004.AI/005.工具/005.5 分钟上手 Google Stitch.md",
+    "009.英语/000.单词本/001.常规.canvas",
+    "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
+    "未归档/muse-ai 设想.md",
+    "未归档/stitch.withgoogle.com.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/003.上下文工程.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/016.最小必要组件.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/000.目录.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/009.技能系统.md",
     "008.数学/003.高等数学/001.函数、极限、连续/assets/Pasted image 20240301003959.png",
     "008.数学/003.高等数学/001.函数、极限、连续/assets",
@@ -244,7 +253,6 @@
     "008.数学/003.高等数学/001.函数、极限、连续/001.函数的概念及常见函数.md",
     "008.数学/003.高等数学/001.函数、极限、连续",
     "008.数学/003.高等数学",
-    "004.AI/007.Claude Code/001.How Claude Code Works/016.最小必要组件.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/015.持久化机制与恢复.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/014.Plan 模式.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/013.Hooks 与可扩展性.md",
@@ -255,13 +263,10 @@
     "004.AI/007.Claude Code/001.How Claude Code Works/008.代码编辑策略.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/007.MCP 运行机制.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/006.技能系统.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/004.系统提示词的设计哲学.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/001.架构与程序入口.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/008.记忆系统.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/002.系统主循环.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/007.多 Agent 架构.md",
-    "007.工具/003.Obsidian/001.Callouts.md",
     "004.AI/007.Claude Code/001.How Claude Code Works",
     "004.AI/007.Claude Code",
     "004.AI/005.工具/assets/Pasted image 20260327143034.png",
@@ -279,7 +284,6 @@
     "004.AI/007.面试题/001.基础篇",
     "004.AI/007.面试题",
     "001.计算机基础/未命名.canvas",
-    "009.英语/000.单词本/001.常规.canvas",
     "未命名.canvas",
     "前端学习，漫漫长路/未命名.canvas",
     "数据结构与算法/代码随想录/链表/未命名.canvas"
