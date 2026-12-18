@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "未归档/muse-ai 设想.md",
-                "mode": "preview",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "muse-ai 设想"
+              "title": "004.政治理论-2"
             }
           },
           {
@@ -89,7 +89,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Machiavelli",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -133,13 +133,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "009.英语/000.单词本/001.常规.canvas",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "001.常规 的大纲"
+              "title": "大纲"
             }
           },
           {
@@ -211,8 +211,7 @@
               "title": "001.概述的笔记属性"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -236,10 +235,37 @@
   },
   "active": "f84b7c512c545213",
   "lastOpenFiles": [
+    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218175717.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218143110.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218115044.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218104426.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets",
+    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/010.链表入门题目-合并两个有序链表.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/008.算法和数据结构简介.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/007.时间复杂度和空间复杂度.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/005.对数器-验证的重要手段.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/003.二进制和位运算.md",
+    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/001.学习算法的语言问题以及如何开通gpt4.md",
+    "未归档/事实描述方法.md",
+    "007.工具/003.Obsidian/001.Callouts.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/001",
+    "004.AI/001.理论基础/001.生成式人工智能导论/000.课程内容说明.md",
+    "未归档/muse-ai 设想.md",
+    "011.文科/004.政治/001.台大王业立《政治学》",
+    "011.文科/005.社会",
+    "011.文科/004.政治",
+    "011.文科/003.经济",
+    "011.文科/002.历史",
+    "011.文科/001.地理",
+    "011.文科",
     "004.AI/005.工具/005.5 分钟上手 Google Stitch.md",
     "009.英语/000.单词本/001.常规.canvas",
     "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
-    "未归档/muse-ai 设想.md",
     "未归档/stitch.withgoogle.com.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/003.上下文工程.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/016.最小必要组件.md",
@@ -250,39 +276,11 @@
     "008.数学/003.高等数学/001.函数、极限、连续/004.函数极限.md",
     "008.数学/003.高等数学/001.函数、极限、连续/003.数列极限.md",
     "008.数学/003.高等数学/001.函数、极限、连续/002.函数的性质.md",
-    "008.数学/003.高等数学/001.函数、极限、连续/001.函数的概念及常见函数.md",
-    "008.数学/003.高等数学/001.函数、极限、连续",
-    "008.数学/003.高等数学",
-    "004.AI/007.Claude Code/001.How Claude Code Works/015.持久化机制与恢复.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/014.Plan 模式.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/013.Hooks 与可扩展性.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/012.用户体验设计.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/011.权限与安全.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/010.记忆系统.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/009.多 Agent 架构.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/008.代码编辑策略.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/007.MCP 运行机制.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/006.技能系统.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/004.系统提示词的设计哲学.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/001.架构与程序入口.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/008.记忆系统.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works/002.系统主循环.md",
-    "004.AI/007.Claude Code/001.How Claude Code Works",
-    "004.AI/007.Claude Code",
     "004.AI/005.工具/assets/Pasted image 20260327143034.png",
     "004.AI/005.工具/assets/Pasted image 20260327142857.png",
     "004.AI/005.工具/assets/Pasted image 20260327142750.png",
     "002.前端/002.CSS/001.基础/assets/Pasted image 20260327111705.png",
     "002.前端/003.JavaScript/002.运行时之浏览器/assets/Pasted image 20260326153206.png",
-    "002.前端/003.JavaScript/002.运行时之浏览器/assets/Pasted image 20260326153016.png",
-    "006.职场实践/002.工程架构/assets/Pasted image 20260326152124.png",
-    "002.前端/001.HTML/assets/弹窗组件.webp",
-    "002.前端/001.HTML/assets/折叠组件.webp",
-    "002.前端/001.HTML/assets",
-    "002.前端/008.前端框架/002.Vue/002.实践",
-    "004.AI/007.面试题/001.基础篇/未命名",
-    "004.AI/007.面试题/001.基础篇",
-    "004.AI/007.面试题",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
     "前端学习，漫漫长路/未命名.canvas",
