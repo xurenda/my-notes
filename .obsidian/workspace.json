@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "004.政治理论-2"
+              "title": "006.政治理论-4"
             }
           },
           {
@@ -53,6 +53,30 @@
               },
               "icon": "lucide-file",
               "title": "001.Callouts"
+            }
+          },
+          {
+            "id": "5bd037ca50eefc7d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "007.工具/004.其他/002.笔记常用字符.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "002.笔记常用字符"
             }
           }
         ]
@@ -89,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Machiavelli",
+                "query": "摇摆州",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -133,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,10 +239,12 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.5
+    "width": 263.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "bases:新建数据库": false,
       "canvas:新建白板": false,
       "switcher:打开快速切换": true,
@@ -229,39 +255,39 @@
       "random-note:开始漫游笔记": true,
       "oz-clear-unused-images:Clear Unused Images": false,
       "cmdr:导出为 PDF": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false
     }
   },
   "active": "f84b7c512c545213",
   "lastOpenFiles": [
-    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218175717.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218143110.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218115044.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218104426.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets",
-    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/010.链表入门题目-合并两个有序链表.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/008.算法和数据结构简介.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/007.时间复杂度和空间复杂度.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/005.对数器-验证的重要手段.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/003.二进制和位运算.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/001.学习算法的语言问题以及如何开通gpt4.md",
-    "未归档/事实描述方法.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.svg",
+    "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
     "007.工具/003.Obsidian/001.Callouts.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/001",
-    "004.AI/001.理论基础/001.生成式人工智能导论/000.课程内容说明.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/005.政治理论-3.md",
+    "007.工具/004.其他/002.笔记常用字符.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/政治理论.excalidraw.svg",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/政治理论.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220174602.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220174017.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220163301.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220151733.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220141259.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220140922.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218175717.png",
     "未归档/muse-ai 设想.md",
+    "未归档/事实描述方法.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261218143110.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets",
+    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
     "011.文科/004.政治/001.台大王业立《政治学》",
-    "011.文科/005.社会",
     "011.文科/004.政治",
-    "011.文科/003.经济",
-    "011.文科/002.历史",
-    "011.文科/001.地理",
     "011.文科",
     "004.AI/005.工具/005.5 分钟上手 Google Stitch.md",
     "009.英语/000.单词本/001.常规.canvas",
@@ -271,16 +297,15 @@
     "004.AI/007.Claude Code/001.How Claude Code Works/016.最小必要组件.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/000.目录.md",
     "004.AI/007.Claude Code/001.How Claude Code Works/009.技能系统.md",
-    "008.数学/003.高等数学/001.函数、极限、连续/assets/Pasted image 20240301003959.png",
     "008.数学/003.高等数学/001.函数、极限、连续/assets",
     "008.数学/003.高等数学/001.函数、极限、连续/004.函数极限.md",
     "008.数学/003.高等数学/001.函数、极限、连续/003.数列极限.md",
     "008.数学/003.高等数学/001.函数、极限、连续/002.函数的性质.md",
-    "004.AI/005.工具/assets/Pasted image 20260327143034.png",
-    "004.AI/005.工具/assets/Pasted image 20260327142857.png",
-    "004.AI/005.工具/assets/Pasted image 20260327142750.png",
-    "002.前端/002.CSS/001.基础/assets/Pasted image 20260327111705.png",
-    "002.前端/003.JavaScript/002.运行时之浏览器/assets/Pasted image 20260326153206.png",
+    "008.数学/003.高等数学/001.函数、极限、连续/001.函数的概念及常见函数.md",
+    "008.数学/003.高等数学/001.函数、极限、连续",
+    "008.数学/003.高等数学",
+    "004.AI/007.Claude Code/001.How Claude Code Works/015.持久化机制与恢复.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
     "前端学习，漫漫长路/未命名.canvas",
