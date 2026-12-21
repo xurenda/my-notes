@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "011.文科/004.政治/001.台大王业立《政治学》/008.政治意识形态-2.md",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/009.政治意识形态-3.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,17 +28,41 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "008.政治意识形态-2"
+              "title": "009.政治意识形态-3"
             }
           },
           {
-            "id": "d98a9d95eb491fa2",
+            "id": "2e941ba8527446c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "007.工具/003.Obsidian/001.Callouts.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "001.Callouts"
+            }
+          },
+          {
+            "id": "5bd037ca50eefc7d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "007.工具/004.其他/002.笔记常用字符.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -89,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "革命式马克思主义",
+                "query": "重商主义",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -133,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "011.文科/004.政治/001.台大王业立《政治学》/008.政治意识形态-2.md",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/009.政治意识形态-3.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,10 +239,12 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.5
+    "width": 263.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "bases:新建数据库": false,
       "canvas:新建白板": false,
       "switcher:打开快速切换": true,
@@ -229,58 +255,58 @@
       "random-note:开始漫游笔记": true,
       "oz-clear-unused-images:Clear Unused Images": false,
       "cmdr:导出为 PDF": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false
     }
   },
   "active": "f84b7c512c545213",
   "lastOpenFiles": [
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.svg",
-    "007.工具/004.其他/002.笔记常用字符.md",
     "011.文科/004.政治/001.台大王业立《政治学》/008.政治意识形态-2.md",
-    "007.工具/003.Obsidian/001.Callouts.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.svg",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/未命名.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/009.政治意识形态-3.md",
     "011.文科/004.政治/001.台大王业立《政治学》/007.政治意识形态-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
+    "007.工具/003.Obsidian/001.Callouts.md",
     "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.svg",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.md",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261221114252.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.svg",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.md",
     "011.文科/004.政治/001.台大王业立《政治学》/005.政治理论-3.md",
+    "007.工具/004.其他/002.笔记常用字符.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
     "011.文科/004.政治/001.台大王业立《政治学》/drawing/政治理论.excalidraw.svg",
     "011.文科/004.政治/001.台大王业立《政治学》/drawing/政治理论.excalidraw.md",
     "011.文科/004.政治/001.台大王业立《政治学》/drawing",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220174602.png",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220174017.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220163301.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220151733.png",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220141259.png",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261220140922.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets",
-    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/010.链表入门题目-合并两个有序链表.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/008.算法和数据结构简介.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/007.时间复杂度和空间复杂度.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/005.对数器-验证的重要手段.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/003.二进制和位运算.md",
-    "001.计算机基础/001.数据结构与算法/001.左程云算法通关/001.入门/001.学习算法的语言问题以及如何开通gpt4.md",
-    "未归档/事实描述方法.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/001",
-    "004.AI/001.理论基础/001.生成式人工智能导论/000.课程内容说明.md",
     "未归档/muse-ai 设想.md",
+    "未归档/事实描述方法.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets",
+    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
     "011.文科/004.政治/001.台大王业立《政治学》",
-    "011.文科/005.社会",
     "011.文科/004.政治",
-    "011.文科/003.经济",
-    "011.文科/002.历史",
-    "011.文科/001.地理",
     "011.文科",
     "004.AI/005.工具/005.5 分钟上手 Google Stitch.md",
     "009.英语/000.单词本/001.常规.canvas",
+    "004.AI/007.Claude Code/001.How Claude Code Works/005.工具系统.md",
+    "未归档/stitch.withgoogle.com.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/003.上下文工程.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/016.最小必要组件.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/000.目录.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/009.技能系统.md",
+    "008.数学/003.高等数学/001.函数、极限、连续/assets",
+    "008.数学/003.高等数学/001.函数、极限、连续/004.函数极限.md",
+    "008.数学/003.高等数学/001.函数、极限、连续/003.数列极限.md",
+    "008.数学/003.高等数学/001.函数、极限、连续",
+    "008.数学/003.高等数学",
+    "004.AI/007.Claude Code/001.How Claude Code Works",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
     "前端学习，漫漫长路/未命名.canvas",
