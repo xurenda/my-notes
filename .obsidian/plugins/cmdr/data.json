@@ -43,12 +43,16 @@
   ],
   "macros": [],
   "explorer": [],
+  "emptyState": [],
+  "textToolbarCommands": [],
   "hide": {
     "statusbar": [],
     "leftRibbon": [
       "新建绘图文件",
       "Local Images Plus  0.15.9\r\nLocalize attachments (plugin folder)"
-    ]
+    ],
+    "editorMenuItems": [],
+    "fileMenuItems": []
   },
   "spacing": "8",
   "advancedToolbar": {
@@ -60,5 +64,6 @@
     "mappedIcons": [],
     "tooltips": false,
     "heightOffset": 0
-  }
+  },
+  "spacingReset": true
 }
