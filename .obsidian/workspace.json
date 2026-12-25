@@ -8,18 +8,15 @@
         "type": "tabs",
         "children": [
           {
-            "id": "f84b7c512c545213",
+            "id": "c7aa883c267eca73",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "011.文科/004.政治/001.台大王业立《政治学》/014.国家-4.md",
-                "file": "011.文科/003.经济/001.老邢微观经济学/002.需求与供给理论-供求.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -32,23 +29,10 @@
               },
               "icon": "lucide-file",
               "title": "014.国家-4"
-              "title": "002.需求与供给理论-供求"
             }
           },
           {
-            "id": "9b0e9696deb145f1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线2.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "供给曲线2.excalidraw"
-            }
-          },
-          {
-            "id": "2e941ba8527446c6",
+            "id": "f84b7c512c545213",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -56,9 +40,7 @@
                 "file": "007.工具/003.Obsidian/001.Callouts.md",
                 "mode": "preview",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -74,12 +56,12 @@
             }
           },
           {
-            "id": "5bd037ca50eefc7d",
+            "id": "d98a9d95eb491fa2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "007.工具/004.其他/002.笔记常用字符.md",
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/014.国家-4.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -94,33 +76,19 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "002.笔记常用字符"
+              "title": "014.国家-4"
             }
           },
           {
-            "id": "5b05710868bd6892",
+            "id": "1552c5085e4e5f8c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "007.工具/002.Markdown/001.markdown公式.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "011.文科/004.政治/001.台大王业立《政治学》/drawing/沙滩卖冰.excalidraw.md"
               },
-              "icon": "lucide-file",
-              "title": "001.markdown公式"
+              "icon": "excalidraw-icon",
+              "title": "沙滩卖冰.excalidraw"
             }
           }
         ]
@@ -157,7 +125,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "重商主义",
+                "query": "纳什均衡",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -181,7 +149,8 @@
               "title": "标签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,7 +171,6 @@
               "type": "outline",
               "state": {
                 "file": "011.文科/004.政治/001.台大王业立《政治学》/014.国家-4.md",
-                "file": "011.文科/003.经济/001.老邢微观经济学/002.需求与供给理论-供求.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -274,32 +242,20 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/002.需求与供给理论-供求.md"
+                "file": "004.AI/011.LangChain/004.Memory/001.概述.md"
               },
               "icon": "lucide-info",
-              "title": "笔记属性"
-            }
-          },
-          {
-            "id": "fab97506498c70c4",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw-sidepanel",
-              "state": {},
-              "icon": "excalidraw-icon",
-              "title": "Excalidraw 侧边面板"
+              "title": "001.概述的笔记属性"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 281.5,
-    "collapsed": true
+    "width": 263.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:新建绘图文件": false,
       "bases:新建数据库": false,
       "canvas:新建白板": false,
       "switcher:打开快速切换": true,
@@ -309,65 +265,59 @@
       "workspaces:管理工作区布局": true,
       "random-note:开始漫游笔记": true,
       "oz-clear-unused-images:Clear Unused Images": false,
+      "cmdr:导出为 PDF": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
-      "cmdr:导出为 PDF": false
+      "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "f84b7c512c545213",
+  "active": "c7aa883c267eca73",
   "lastOpenFiles": [
-    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线2.excalidraw.md",
-    "011.文科/003.经济/001.老邢微观经济学/002.需求与供给理论-供求.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线.excalidraw.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线.excalidraw.svg",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线2.excalidraw.svg",
-    "007.工具/002.Markdown/001.markdown公式.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/斜率.excalidraw.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/需求量变动.excalidraw.md",
-    "007.工具/003.Obsidian/001.Callouts.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/014.国家-4.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/沙滩卖冰.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/沙滩卖冰.excalidraw.svg",
+    "007.工具/004.其他/002.笔记常用字符.md",
+    "beach-ice-export.png",
+    "beach-ice-create.request.json",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制投票方式.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/005.政治理论-3.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/004.政治理论-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/010.政治意识形态-4.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/009.政治意识形态-3.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/008.政治意识形态-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/007.政治意识形态-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/012.国家-2.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/011.国家-1.md",
+    "011.文科/004.政治/001.台大王业立《政治学》/013.国家-3.md",
     "011.文科/003.经济/001.老邢微观经济学/drawing/需求量变动.excalidraw.svg",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/需求曲线.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/需求量变动.excalidraw.md",
     "011.文科/003.经济/001.老邢微观经济学/drawing/需求曲线.excalidraw.svg",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/需求曲线.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/斜率.excalidraw.svg",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/斜率.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线2.excalidraw.svg",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线2.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线.excalidraw.svg",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/供给曲线.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing",
+    "011.文科/003.经济/001.老邢微观经济学/002.需求与供给理论-供求.md",
     "011.文科/003.经济/001.老邢微观经济学/001.导论：经济学的基本套路.md",
     "011.文科/003.经济/001.老邢微观经济学/000.课程内容说明.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/斜率.excalidraw.svg",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/slope-check.png",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/slope-apply.request.json",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/slope-create.request.json",
-    "011.文科/003.经济/001.老邢微观经济学/drawing",
-    "011.文科/004.政治/001.台大王业立《政治学》/013.国家-3.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/012.国家-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/013.国家-3.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/014.国家-4.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/003.政治理论-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/002.政治学与政治科学-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261224104339.png",
-    "007.工具/004.其他/002.笔记常用字符.md",
-    "007.工具/003.Obsidian/001.Callouts.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制投票方式.excalidraw.svg",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制投票方式.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制.excalidraw.svg",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261223174058.png",
-    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
     "011.文科/003.经济/001.老邢微观经济学",
-    "011.文科/003.经济",
-    "011.文科/004.政治/001.台大王业立《政治学》/009.政治意识形态-3.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/国体分类.excalidraw.svg",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/国体分类.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/011.国家-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/010.政治意识形态-4.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/008.政治意识形态-2.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/007.政治意识形态-1.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/006.政治理论-4.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/现代意识形态光谱.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/新制度研究.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/005.政治理论-3.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261224104339.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261223174058.png",
+    "011.文科/004.政治/001.台大王业立《政治学》/drawing/多数决制投票方式.excalidraw.svg",
     "011.文科/004.政治/001.台大王业立《政治学》/drawing",
     "011.文科/004.政治/001.台大王业立《政治学》/assets",
+    "011.文科/004.政治/001.台大王业立《政治学》/001",
     "011.文科/004.政治/001.台大王业立《政治学》",
+    "011.文科/005.社会",
     "011.文科/004.政治",
+    "011.文科/003.经济",
     "009.英语/000.单词本/001.常规.canvas",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
