@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 jobs:
   update:
@@ -29,3 +30,28 @@ jobs:
           git add --all
           git commit -m "Update submodules" || echo "No changes to commit"
           git push
+
+  update-v5-site:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: xurenda/quartz-v5-site
+          ref: v5
+          fetch-depth: 0
+          submodules: recursive
+          token: ${{ secrets.PAT_TOKEN }}
+
+      - name: Update content submodule
+        run: |
+          git submodule update --init --recursive
+          git submodule update --remote content
+
+      - name: Commit and push
+        run: |
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions - update submodules"
+          git add content
+          git commit -m "Update notes submodule" || echo "No changes to commit"
+          git push origin HEAD:v5
