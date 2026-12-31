@@ -1,0 +1,16 @@
+{
+  "accentColor": "",
+  "theme": "obsidian",
+  "cssTheme": "",
+  "translucency": false,
+  "enabledCssSnippets": [
+    "my"
+  ],
+  "nativeMenus": false,
+  "showViewHeader": true,
+  "baseFontSize": 14,
+  "textFontFamily": "",
+  "interfaceFontFamily": "",
+  "monospaceFontFamily": "JetBrains Mono",
+  "showRibbon": false
+}

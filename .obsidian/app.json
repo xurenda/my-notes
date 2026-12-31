@@ -1,0 +1,25 @@
+{
+  "promptDelete": false,
+  "trashOption": "local",
+  "attachmentFolderPath": "./assets",
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false,
+  "readableLineLength": true,
+  "strictLineBreaks": true,
+  "defaultViewMode": "preview",
+  "rightToLeft": false,
+  "useTab": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "未归档",
+  "tabSize": 4,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "spellcheck": true,
+  "showUnsupportedFiles": true
+}
