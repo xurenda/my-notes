@@ -1,12 +1,5 @@
 ---
-title: My Notes
-permalink: notes-index
-description: 个人 Obsidian 笔记库首页：说明本地打开方式，以及用 GitHub Pages 与 Quartz 浏览在线站点。
-socialDescription: Obsidian 笔记库首页，含本地与在线浏览说明。
-tags:
-  - 工具
-aliases:
-  - 笔记首页
+title: Xu's Notes
 date: 2023-11-24 16:47
 modified: 2025-11-15 21:02
 ---

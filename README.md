@@ -1,12 +1,6 @@
 ---
-title: README
-permalink: notes-readme
-description: 说明本仓库个人笔记的两种使用方式：用 Obsidian 在本地打开以获得完整插件与阅读体验，或通过 GitHub Pages 与 Quartz 生成在线站点供浏览。文中提醒在线预览往往不能完全还原本地效果，并给出克隆仓库、安装软件与启用内置插件的具体步骤。
-socialDescription: 说明本地如何用 Obsidian 打开本仓库以获得完整插件与阅读体验，以及如何通过 GitHub Pages 与 Quartz 查看在线站点，并提醒预览有局限。
-tags:
-  - 工具
 date: 2023-11-24 16:50
-modified: 2026-12-31 14:12
+modified: 2026-12-31 18:17
 ---
 
 > [!warning] 注意
