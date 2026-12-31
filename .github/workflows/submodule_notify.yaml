@@ -24,11 +24,17 @@ jobs:
           git submodule update --recursive --remote
 
       - name: Commit
+        env:
+          NOTES_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           git config user.email "actions@github.com"
           git config user.name "GitHub Actions - update submodules"
           git add --all
-          git commit -m "Update submodules" || echo "No changes to commit"
+          if [ -z "$NOTES_MESSAGE" ]; then
+            NOTES_MESSAGE="$(git -C content log -1 --pretty=%s)"
+          fi
+          NOTES_SUBJECT="$(printf '%s\n' "$NOTES_MESSAGE" | head -n 1)"
+          git commit -m "my-notes: ${NOTES_SUBJECT}" || echo "No changes to commit"
           git push
 
   update-v5-site:
@@ -49,9 +55,15 @@ jobs:
           git submodule update --remote content
 
       - name: Commit and push
+        env:
+          NOTES_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           git config user.email "actions@github.com"
           git config user.name "GitHub Actions - update submodules"
           git add content
-          git commit -m "Update notes submodule" || echo "No changes to commit"
+          if [ -z "$NOTES_MESSAGE" ]; then
+            NOTES_MESSAGE="$(git -C content log -1 --pretty=%s)"
+          fi
+          NOTES_SUBJECT="$(printf '%s\n' "$NOTES_MESSAGE" | head -n 1)"
+          git commit -m "my-notes: ${NOTES_SUBJECT}" || echo "No changes to commit"
           git push origin HEAD:v5
