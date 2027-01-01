@@ -9,7 +9,7 @@ modified: 2026-12-31 15:54
 
 相关文件：
 
-- `compress_images.py`：把图片转成 WebP，必要时缩小尺寸。默认只预览，不改文件。
+- `compress_images.py`：把图片转成 WebP，必要时缩小尺寸。转成 WebP 反而更大时，改为压缩原格式。默认只预览，不改文件。
 - `list_images.py`：列出图片以及被哪些笔记引用。只读。
 - `rewrite_image_refs.py`：按映射更新笔记里的图片引用。默认只预览。
 - `image_common.py`：上面几个脚本共用的路径和依赖检查。
@@ -50,7 +50,7 @@ python3 -m pip install --user --break-system-packages Pillow
 - 画质优先保真，WebP 质量为 90。
 - 宽或高超过 2160 时，按比例缩小，使宽和高都不超过 2160。
 - 已经是 `.webp`、尺寸未超限、并且再压也不会更小，就保持原文件。
-- 转成 WebP 后如果文件更大，并且尺寸没有缩小，就保留原文件。
+- 转成 WebP 后如果文件更大，并且尺寸没有缩小，就不要转成 WebP，改为在原格式上压缩。PNG 和 BMP 用无损压缩，JPEG 按质量 90 重编码。原格式压缩后如果更小，就替换原文件，后缀不变，笔记引用也不用改。原格式压缩后如果没有更小，就保留原文件。
 - 跳过 `.git/`、`.obsidian/`、`.trash/`、`node_modules/`、`Extra/fonts/`、`Extra/commit/`、`Extra/Excalidraw/`、`Extra/Template/`。
 - 不处理网络图片，也不处理笔记正文里的示例代码。
 - 调色板 PNG 如果带透明信息，转成 WebP 时要保留透明通道，不能把透明背景压成不透明。

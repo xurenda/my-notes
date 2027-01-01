@@ -97,6 +97,24 @@ def image_has_transparency(image) -> bool:
     return "transparency" in image.info
 
 
+def encode_original(path: Path, image) -> bytes | None:
+    """在原格式上再压一次。PNG 和 BMP 无损，JPEG 按质量 90 重编码。"""
+    suffix = path.suffix.lower()
+    buf = BytesIO()
+    if suffix == ".png":
+        image.save(buf, format="PNG", optimize=True, compress_level=9)
+    elif suffix in {".jpg", ".jpeg"}:
+        converted = image
+        if converted.mode not in {"RGB", "L"}:
+            converted = converted.convert("RGB")
+        converted.save(buf, format="JPEG", quality=WEBP_QUALITY, optimize=True)
+    elif suffix == ".bmp":
+        image.save(buf, format="BMP")
+    else:
+        return None
+    return buf.getvalue()
+
+
 def encode_webp(image, dest_size: tuple[int, int]) -> bytes:
     Image = require_pillow()
     converted = image
@@ -141,6 +159,9 @@ def plan_one(path: Path, vault: Path) -> dict[str, object]:
             dest_rel = rel_to_vault(dest, vault)
             already_webp = path.suffix.lower() == ".webp"
             encoded = encode_webp(image, (new_width, new_height))
+            original_encoded = None
+            if (not already_webp) and (not resized) and len(encoded) >= original_size:
+                original_encoded = encode_original(path, image)
     except Exception as exc:  # noqa: BLE001
         return {
             "src": rel,
@@ -168,6 +189,12 @@ def plan_one(path: Path, vault: Path) -> dict[str, object]:
     elif (not already_webp) and (not resized) and len(encoded) >= original_size:
         keep_original = True
         reason = "webp-not-smaller"
+        if original_encoded is not None and len(original_encoded) < original_size:
+            keep_original = False
+            reason = "original-compressed"
+            encoded = original_encoded
+            dest = path
+            dest_rel = rel
 
     if dest.exists() and dest.resolve() != path.resolve():
         return {
@@ -254,7 +281,12 @@ def main() -> int:
         item = plan_one(path, vault)
         old_total += int(item["old_bytes"])
         new_total += int(item["new_bytes"])
-        action = "保持" if item["keep_original"] else "转换"
+        if item["keep_original"]:
+            action = "保持"
+        elif item["reason"] == "original-compressed":
+            action = "原格式压缩"
+        else:
+            action = "转换"
         extra = f"  {item['error']}" if item.get("error") else ""
         print(
             f"{action}  {item['src']}  {item['width']}x{item['height']} {format_kb(int(item['old_bytes']))}"

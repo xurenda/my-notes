@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,19 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "a9a15cc4e01c8777",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "011.文科/004.政治/001.台大王业立《政治学》/drawing/政体类型.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "政体类型.excalidraw"
+              "title": "014.成本论"
             }
           },
           {
@@ -177,7 +165,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "index.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -259,7 +247,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.5
+    "width": 263.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -279,6 +268,13 @@
   },
   "active": "23da1360cbc7d52d",
   "lastOpenFiles": [
+    "Extra/fonts/assets/Pasted image 20240105110427.webp",
+    "Extra/fonts/assets/Pasted image 20240105110059.webp",
+    "Extra/fonts/assets/Pasted image 20240105105911.webp",
+    "Extra/commit/__pycache__/image_common.cpython-314.pyc",
+    "Extra/commit/__pycache__/compress_images.cpython-314.pyc",
+    "Extra/commit/__pycache__",
+    "index.md",
     "README.md",
     "011.文科/003.经济/001.老邢微观经济学/008.效用理论-序数效用论.md",
     "011.文科/003.经济/001.老邢微观经济学/001.导论：经济学的基本套路.md",
@@ -295,8 +291,6 @@
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229163810.webp",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229144226.webp",
     "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229113454.webp",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261224104339.webp",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261223174058.webp",
     "Extra/commit/tags.md",
     "Extra/commit/frontmatter.md",
     "Extra/commit/images.md",
@@ -309,14 +303,10 @@
     "Extra/commit/rewrite_image_refs.py",
     "Extra/commit/list_images.py",
     "Extra/commit/compress_images.py",
-    "Extra/commit/image_common.py",
-    "Extra/commit/__pycache__/check_frontmatter.cpython-313.pyc",
-    "Extra/commit/__pycache__",
     "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-前言.md",
     "007.工具/004.其他/002.笔记常用字符.md",
     "011.文科/004.政治/001.台大王业立《政治学》/018.政体-独裁政体.md",
     "Extra/Excalidraw/Template.excalidraw.md",
-    "index.md",
     "011.文科/004.政治/001.台大王业立《政治学》/013.国家-比例代表制.md",
     "011.文科/004.政治/001.台大王业立《政治学》/017.政体-民主的实践.md",
     "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
@@ -324,7 +314,6 @@
     "009.英语/001.单词/001.词根/002.car-cur-cour.md",
     "未归档/muse-ai 设想.md",
     "011.文科/004.政治/001.台大王业立《政治学》/015.政体-民主与独裁.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/drawing/政体类型.excalidraw.md",
     "009.英语/000.单词本/001.常规.canvas",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
