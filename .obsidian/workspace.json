@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "014.成本论"
+              "title": "014.成本论-各种成本"
+            }
+          },
+          {
+            "id": "80caab076633b2e7",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "011.文科/003.经济/001.老邢微观经济学/drawing/规模经济与规模不经济.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "规模经济与规模不经济.excalidraw"
+            }
+          },
+          {
+            "id": "de31261d02ca6cd1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "011.文科/003.经济/001.老邢微观经济学/drawing/外在经济与外在不经济.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "外在经济与外在不经济.excalidraw"
             }
           },
           {
@@ -84,6 +108,32 @@
               "icon": "lucide-file",
               "title": "001.Callouts"
             }
+          },
+          {
+            "id": "7458315201998361",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "007.工具/002.Markdown/001.markdown公式.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "001.markdown公式"
+            }
           }
         ]
       }
@@ -119,7 +169,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Pasted image 20240403225025.png",
+                "query": "规模报酬",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -165,7 +215,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -268,52 +318,52 @@
   },
   "active": "23da1360cbc7d52d",
   "lastOpenFiles": [
-    "Extra/fonts/assets/Pasted image 20240105110427.webp",
-    "Extra/fonts/assets/Pasted image 20240105110059.webp",
-    "Extra/fonts/assets/Pasted image 20240105105911.webp",
-    "Extra/commit/__pycache__/image_common.cpython-314.pyc",
-    "Extra/commit/__pycache__/compress_images.cpython-314.pyc",
-    "Extra/commit/__pycache__",
+    "011.文科/003.经济/001.老邢微观经济学/assets/Pasted image 20270101162832.webp",
+    "011.文科/003.经济/001.老邢微观经济学/016.成本论-长期成本分析.md",
+    "011.文科/003.经济/001.老邢微观经济学/015.成本论-短期成本分析.md",
+    "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_18-36-29.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_18-33-54.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-35-04.webp",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/外在经济与外在不经济.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/规模经济与规模不经济.excalidraw.md",
+    "external-economy-preview-fixed.png",
+    "external-economy-fix-o.json",
+    "external-economy-fix-o.json.3744539522",
+    "lac-excalidraw-preview-2.png",
+    "lac-apply-request.json",
+    "external-economy-preview.png",
+    "external-economy-create.json",
+    "external-economy-create.json.751073611",
+    "lac-open-request.json",
+    "lac-read-request.json",
+    "lac-excalidraw-preview.png",
+    "lac-export-request.json",
+    "lac-create-request.json",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-55-22.webp",
+    "011.文科/003.经济/001.老邢微观经济学/012.生产理论-一种可变要素的生产函数.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/Pasted image 20270101162832.png",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-06-46.webp",
+    "007.工具/004.其他/002.笔记常用字符.md",
+    "007.工具/002.Markdown/001.markdown公式.md",
+    "011.文科/003.经济/001.老邢微观经济学/011.生产理论-常见生产函数.md",
+    "011.文科/003.经济/001.老邢微观经济学/001.导论：经济学的基本套路.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/成本定义与计算公式.excalidraw.md",
+    "cost-definition-formula-fix.json",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/短期成本种类.excalidraw.md",
     "index.md",
     "README.md",
     "011.文科/003.经济/001.老邢微观经济学/008.效用理论-序数效用论.md",
-    "011.文科/003.经济/001.老邢微观经济学/001.导论：经济学的基本套路.md",
     "011.文科/003.经济/001.老邢微观经济学/000.课程内容说明.md",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/010.动态规划/assets/Pasted image 20231108150925.webp",
     "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/007.两个维度权衡问题.md",
     "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/008.监控二叉树.md",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/assets/f3534221ab415175a197473e8d614210_MD5.webp",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/assets/6bd79f34af75d7ec9f438de99e5e2303_MD5.webp",
     "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/006.加油站.md",
     "002.前端/001.HTML/003.5 个冷门的 HTML 标签.md",
-    "Extra/assets/2.webp",
-    "Extra/assets/1.webp",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229163810.webp",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229144226.webp",
-    "011.文科/004.政治/001.台大王业立《政治学》/assets/Pasted image 20261229113454.webp",
     "Extra/commit/tags.md",
     "Extra/commit/frontmatter.md",
     "Extra/commit/images.md",
     "Extra/commit/README.md",
     "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
-    "Extra/commit/__pycache__/rewrite_image_refs.cpython-313.pyc",
-    "Extra/commit/__pycache__/list_images.cpython-313.pyc",
-    "Extra/commit/__pycache__/compress_images.cpython-313.pyc",
-    "Extra/commit/__pycache__/image_common.cpython-313.pyc",
-    "Extra/commit/rewrite_image_refs.py",
-    "Extra/commit/list_images.py",
-    "Extra/commit/compress_images.py",
-    "011.文科/004.政治/001.台大王业立《政治学》/001.政治学与政治科学-前言.md",
-    "007.工具/004.其他/002.笔记常用字符.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/018.政体-独裁政体.md",
-    "Extra/Excalidraw/Template.excalidraw.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/013.国家-比例代表制.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/017.政体-民主的实践.md",
-    "011.文科/003.经济/001.老邢微观经济学/014.成本论.md",
-    "002.前端/003.JavaScript/002.运行时之浏览器/004.DOM：查.md",
-    "009.英语/001.单词/001.词根/002.car-cur-cour.md",
-    "未归档/muse-ai 设想.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/015.政体-民主与独裁.md",
     "009.英语/000.单词本/001.常规.canvas",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
