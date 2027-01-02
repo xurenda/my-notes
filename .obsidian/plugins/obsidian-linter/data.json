@@ -50,11 +50,11 @@
       "date-created-key": "date",
       "date-modified": true,
       "date-modified-key": "modified",
-      "format": "YYYY-MM-DD kk:mm",
+      "format": "YYYY-MM-DD HH:mm",
       "date-created-source-of-truth": "frontmatter",
-      "date-modified-source-of-truth": "file system",
+      "date-modified-source-of-truth": "user or Linter edits",
       "convert-to-utc": false,
-      "update-on-file-contents-updated": "never"
+      "update-on-file-contents-updated": "after 5 seconds"
     },
     "yaml-title": {
       "enabled": false,

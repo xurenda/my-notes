@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/020.完全竞争市场-总结.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,31 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "014.成本论-各种成本"
-            }
-          },
-          {
-            "id": "80caab076633b2e7",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/drawing/规模经济与规模不经济.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "规模经济与规模不经济.excalidraw"
-            }
-          },
-          {
-            "id": "de31261d02ca6cd1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/drawing/外在经济与外在不经济.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "外在经济与外在不经济.excalidraw"
+              "title": "020.完全竞争市场-总结"
             }
           },
           {
@@ -169,7 +145,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "规模报酬",
+                "query": "\"[[017.完全竞争市场\"",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -215,7 +191,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
+                "file": "011.文科/003.经济/001.老邢微观经济学/020.完全竞争市场-总结.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -316,54 +292,54 @@
       "obsidian-excalidraw-plugin:新建绘图文件": false
     }
   },
-  "active": "23da1360cbc7d52d",
+  "active": "100ae5ead0fcd227",
   "lastOpenFiles": [
-    "011.文科/003.经济/001.老邢微观经济学/assets/Pasted image 20270101162832.webp",
-    "011.文科/003.经济/001.老邢微观经济学/016.成本论-长期成本分析.md",
-    "011.文科/003.经济/001.老邢微观经济学/015.成本论-短期成本分析.md",
-    "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
-    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_18-36-29.webp",
-    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_18-33-54.webp",
-    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-35-04.webp",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/外在经济与外在不经济.excalidraw.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/规模经济与规模不经济.excalidraw.md",
-    "external-economy-preview-fixed.png",
-    "external-economy-fix-o.json",
-    "external-economy-fix-o.json.3744539522",
-    "lac-excalidraw-preview-2.png",
-    "lac-apply-request.json",
-    "external-economy-preview.png",
-    "external-economy-create.json",
-    "external-economy-create.json.751073611",
-    "lac-open-request.json",
-    "lac-read-request.json",
-    "lac-excalidraw-preview.png",
-    "lac-export-request.json",
-    "lac-create-request.json",
-    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-55-22.webp",
-    "011.文科/003.经济/001.老邢微观经济学/012.生产理论-一种可变要素的生产函数.md",
-    "011.文科/003.经济/001.老邢微观经济学/assets/Pasted image 20270101162832.png",
-    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-01_16-06-46.webp",
-    "007.工具/004.其他/002.笔记常用字符.md",
+    "012.书籍/assets/工作、消费主义和新穷人.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-03_00-18-13.webp",
+    "011.文科/003.经济/001.老邢微观经济学/019.完全竞争市场-长期均衡.md",
+    "011.文科/003.经济/001.老邢微观经济学/020.完全竞争市场-总结.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-03_00-11-52.webp",
+    "011.文科/003.经济/001.老邢微观经济学/018.完全竞争市场-短期均衡.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-54-29.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-50-33.webp",
     "007.工具/002.Markdown/001.markdown公式.md",
-    "011.文科/003.经济/001.老邢微观经济学/011.生产理论-常见生产函数.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-44-41.webp",
+    "011.文科/003.经济/001.老邢微观经济学/017.完全竞争市场.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-36-06.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-29-00.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_23-09-36.webp",
+    "007.工具/004.其他/002.笔记常用字符.md",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_22-59-14.webp",
+    "011.文科/003.经济/001.老邢微观经济学/assets/PixPin_2027-01-02_22-54-23.webp",
+    "011.文科/003.经济/001.老邢微观经济学/014.成本论-各种成本.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/014.Plan 模式.md",
+    "004.AI/007.Claude Code/001.How Claude Code Works/011.权限与安全.md",
+    "004.AI/006.其他/001.LLMForEverybody/001.预训练/008.训练框架/001.综述.md",
+    "004.AI/006.其他/001.LLMForEverybody/001.预训练/007.并行策略/001.综述.md",
+    "004.AI/006.其他/004.LLMForEverybody/001.预训练/007.并行策略/001.综述.md",
+    "004.AI/006.其他/004.LLMForEverybody/001.预训练/007.并行策略",
+    "004.AI/006.其他/004.LLMForEverybody/001.预训练",
+    "004.AI/006.其他/004.LLMForEverybody",
+    "004.AI/006.其他/001.LLMForEverybody/001.预训练/002.优化器/002.SGD.md",
+    "004.AI/006.其他/001.LLMForEverybody/001.预训练/002.优化器/001.发展历史.md",
+    "002.前端/003.JavaScript/003.运行时之 Node.js/002.npm.md",
+    "www.npmjs.com.md",
+    "011.文科/003.经济/001.老邢微观经济学/006.需求与供给理论-剩余.md",
+    "012.书籍/001.工作、消费主义和新穷人.md",
+    "011.文科/003.经济/001.老邢微观经济学/010.生产理论-生产要素.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/市场类型.excalidraw.md",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/_market_types_apply.json",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/_market_types_export.json",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/_market_types_create.json",
+    "011.文科/003.经济/001.老邢微观经济学/drawing/市场.excalidraw.md",
     "011.文科/003.经济/001.老邢微观经济学/001.导论：经济学的基本套路.md",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/成本定义与计算公式.excalidraw.md",
-    "cost-definition-formula-fix.json",
-    "011.文科/003.经济/001.老邢微观经济学/drawing/短期成本种类.excalidraw.md",
-    "index.md",
-    "README.md",
+    "011.文科/003.经济/001.老邢微观经济学/016.成本论-长期成本分析.md",
+    "012.书籍/国家为什么会失败/读书分享.md",
+    "012.书籍/assets",
+    "012.书籍/未命名",
     "011.文科/003.经济/001.老邢微观经济学/008.效用理论-序数效用论.md",
-    "011.文科/003.经济/001.老邢微观经济学/000.课程内容说明.md",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/007.两个维度权衡问题.md",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/008.监控二叉树.md",
-    "001.计算机基础/001.数据结构与算法/002.代码随想录/009.贪心算法/006.加油站.md",
-    "002.前端/001.HTML/003.5 个冷门的 HTML 标签.md",
-    "Extra/commit/tags.md",
-    "Extra/commit/frontmatter.md",
-    "Extra/commit/images.md",
-    "Extra/commit/README.md",
-    "011.文科/004.政治/001.台大王业立《政治学》/000.课程内容说明.md",
+    "012.书籍/国家为什么会失败",
+    "012.书籍",
     "009.英语/000.单词本/001.常规.canvas",
     "001.计算机基础/未命名.canvas",
     "未命名.canvas",
